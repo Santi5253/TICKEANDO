@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TICKEANDO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<h1>TICKEANDO</h1>
+<body>
+    <br>
+    <p><h2>¡Bienvenidos a TICKEANDO!</h2><br>
+    ¿Listo para la mejor experiencia musical? Ticketeando es la forma más fácil y rápida de asegurar tu lugar en los conciertos que más te gustan.<br>
+    En nuestro sitio, no solo encontrarás toda la información que necesitas sobre tus artistas favoritos, sino que también podrás comprar tus entradas de manera segura y sin complicaciones.<br>
+    Simplemente llena el formulario con tus datos, selecciona el concierto al que quieres ir, y con unos pocos clics, tendrás tus entradas. ¡Así de sencillo!<br>
+    Nos vemos en el show, ¡prepárate para vibrar con la música en vivo!</p>
+    <section class="form-register">  
+        <h4> Nuestros eventos </h4>     
+        
+        <label for="Nombres">Nombres completos</label>
+        <input class="Controls " type="text" name="Nombres" id="Nombres" placeholder="Ingresa tus nombres" required><br>
+        
+        <label for="apellidos">Apellidos completos</label>
+        <input class="Controls" typ="text" name="apellidos" id="apellidos" placeholder="Ingresa tus apellidos" required><br>
+
+
+        
+        <label for="email">Correo electronico</label>
+
+        <input class="Controls" type="email" id="email" name="email" placeholder="Ingresa tu correo electronico"/>
+
+        
+
+
+        <label for="Número de telefono">Número de telefono</label>
+        <input class="Controls "type="tel" id="tel" name="tel" placeholder="Ingresa tu numero de telefono" pattern="[0-9]*" maxlength="10"/><br>
+       
+       
+        <label for="Edad">¿Qué edad tienes?</label><br>
+        <Select class="Controls" type="Edad" name="Edad" required><br>
+                <option value="">-- Selecciona una opción --</option>
+                <option value="">Menor de 18 años</option>
+                <option value="">Mayor de 18 años</option><br>
+        </Select>
+
+        <label for="evento">¿A qué evento te gustaria asistir?</label><br>
+        <Select class="Controls" type="evento" name="evento" required><br>
+                <option value="">-- Selecciona una opción --</option>
+                <option value="">Concierto de salsa</option>
+                <option value="">Concierto de bachata</option>
+                <option value="">Concierto de merengue</option>
+                <option value="">Concierto de vallenato</option>
+
+
+        </Select>        
+
+       
+     <label for="myDate">¿Qué dia de septiembre te gustaria asistir?</label> <br>
+        <input class="Controls" type="date" name="myDate" min="2025-09-05" max="2025-09-30" id="myDate"/><br>
+     
+     
+        <p1></p1>
+
+        <form action="pago.html" method="get">
+        <div class="form-group">
+           <input class="botons" type="submit" value="Realizar pago">
+        </div> 
+        </form>
+
+    </section>
+<script src="script.js"></script>
+</body>
+</html>

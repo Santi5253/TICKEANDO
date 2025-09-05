@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TICKEANDO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<h1>TICKEANDO</h1>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<body>
+    <br>
+    <h2>PAGA POR UNA EXPERIENCIA</h2><br>
+    <p>
+        Por favor, ingresa tu información de pago de forma segura.<br>
+        Toda la información que proporciones en este formulario está protegida y encriptada para garantizar tu seguridad. Nunca compartiremos tus datos con terceros.<br>
+        Precaución: Nunca solicitaremos tu número de tarjeta de crédito, código de seguridad (CVV) o cualquier otra información sensible por correo electrónico o por teléfono. <br>
+        Solo ingresa estos datos directamente en este formulario.<br>
+        Si tienes alguna pregunta o encuentras algo sospechoso, por favor contáctanos de inmediato a través de nuestros canales de soporte.<br>
+        Al hacer clic en "Pagar", confirmas que has revisado tu pedido y que aceptas los términos y condiciones de la compra.</p>
+
+    <form action="form.html" method="get" class="volver-form">
+        <div class="form-group">
+           <input class="botons volver-btn" type="submit" value="Volver">
+        </div> 
+
+        </form>
+    <section class="form-register">  
+        <h4> INFORMACIÓN REQUERIDA </h4>     
+        
+        <label for="email">Confirma tu correo electronico</label>
+
+        <input class="Controls" type="email" id="email" name="email" placeholder="Ingresa tu correo electronico" required/>
+
+        <label for="Número de telefono">Confirma tu número de telefono</label>
+        <input class="Controls "type="tel" id="tel" name="tel" placeholder="Ingresa tu numero de telefono" pattern="[0-9]*" maxlength="10" required/><br>
+        
+      
+        <label for="tipo de identificación">Tipo de identificación</label><br>
+        <Select class="Controls" type="Tipo" name="Tipo" required><br>
+                <option value="">-- Selecciona una opción --</option>
+                <option value="">Pasaporte</option>
+                <option value="">Cedula de ciudadania</option>               
+                <option value="">Cedula de extranjeria</option>                
+        </Select> 
+
+
+        <label for="Número de identificación">Número de identificación</label>
+        <input class="Controls "type="numero" id="numero" name="numero" placeholder="Ingresa tu numero de identificación" pattern="[0-9]*" maxlength="10" required/><br>
+       
+
+        <label for="metodo de pago">Métodos de pago</label><br>
+        <Select class="Controls" type="metodo" name="metodo" required><br>
+                <option value="">-- Selecciona una opción --</option>
+                <option value="">Efecty</option>
+                <option value="">Tarjeta debito</option>               
+                <option value="">Tarjeta Credito</option>                
+                <option value="">PSE</option>
+
+        </Select>        
+
+
+        <div class="form-group">
+           <input class="botons" type="button" value="Confirmar pago" onclick="confirmarCompra()">
+        </div> 
+
+<script>
+    
+  function confirmarCompra() {
+    Swal.fire({
+      title: '¿Estás seguro?',
+      text: "Estás a punto de realizar la compra",
+      icon: 'warning',
+      showCancelButton: true,
+      confirmButtonColor: '#3085d6',
+      cancelButtonColor: '#d33',
+      confirmButtonText: 'Sí, confirmar',
+      cancelButtonText: 'Cancelar'
+    }).then((result) => {
+      if (result.isConfirmed) {
+        Swal.fire({
+          icon: 'success',
+          title: '¡Compra exitosa!',
+          text: 'TICKEANDO AGRADECE Y ALEGRA TU COMPRA, QUE LA PASES EXCELENTE',
+          confirmButtonText: 'Aceptar'
+        });
+      }
+    });
+  }
+</script>
+        
+
+    </section>
+<script src="script.js"></script>
+</body>
+</html>

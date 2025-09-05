@@ -1,0 +1,98 @@
+h1 {
+    font-family: 'Arial Black';
+    font-size: 56px;
+    text-align: center;
+    color: rgb(255, 255, 255); 
+    background:  #24303c;
+
+
+}
+
+
+h2{
+    font-family: 'Arial Black';
+    color:  #24303c;
+}
+
+
+
+
+body {
+    text-align: center;
+    background-image: url(https://images.unsplash.com/photo-1619229666372-3c26c399a4cb?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8);
+
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.form-register {
+    width: 400px;
+    background: #24303c;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 4px;
+    font-family:'calibri' ;
+    color: white;
+
+}
+
+.form-register h4{
+    font-family: 'calibri';
+    font-size: 24px;
+    margin-bottom: 20px;
+
+}
+
+.Controls{
+    width: 100px;
+    background:  #24303c;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    border: 1px solid #1f53c5;
+    font-family: 'calibri';
+    display: block;   /* fuerza que cada uno ocupe toda la línea */
+    margin: 10px auto; /* separa hacia abajo */
+    width: 80%;       /* ajusta ancho (puedes cambiarlo a tu gusto) */
+}
+
+.form-register .botons{
+    font-family: 'calibri';
+    width: 100%;
+    background: #1f53c5;
+    border: none;
+    padding: 12px;
+    color: white;
+    margin: 16px 0;
+    font-size: 16px;
+}
+
+/* Ubicar el botón arriba a la izquierda */
+.volver-form {
+  position: absolute; /* lo fijamos en la esquina */
+  top: 20px;          /* distancia desde arriba */
+  left: 20px;         /* distancia desde la izquierda */
+  margin: 10;
+}
+
+/* Estilo para mantener coherencia */
+.volver-btn {
+  background-color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Efecto hover */
+.volver-btn:hover {
+  background-color: #1f53c5;
+}
+
